@@ -6,18 +6,17 @@ It's being developed on platforms like PC, Wii and DS.
 
 [Join the discord!](https://discord.gg/v9mSurbGDE)
 
-## ✨ What can you do with LendeVerse?
+## ❔ What can you do with LendeVerse?
 - 💬 You can chat with others or with friends.
 - 👥 Create your own account.
 - 🤝 Send friend requests by their Friend Code. And accept it or refuse them.
 
 ## 🖥️ Compatibility
-- PC / Web : Available for testing*
-- Nintendo Wii : **Available for TESTING NOW*** (Don't try to put the website on the internet channel.)
-- Nintendo DS : Planned
+- [Web/PC](https://sites.google.com/view/lendeverse/home)
+- [Wii Repository](https://github.com/Guyis573/LendeVerse-Wii)
+- Nintendo DS : Working...
 - Android : Planned
 
-***Go to How to access**
 
 ## 🛠️ What is it built with?
 LendeVerse is built using web technologies and Cloudflare services.
@@ -25,21 +24,15 @@ LendeVerse is built using web technologies and Cloudflare services.
 - CSS
 - JavaScript
 - Cloudflare Workers
-- Cloudflare Database
+- Cloudflare D1
 
 ## 🚧 Development
 LendeVerse is still growing. There are many things to do!
 
-The PC version has working features such as public chat and friend requests.
-The Wii version is finally released! Go to **How to access** to access it.
-Nintendo DS and Android versions are planned for the future.
+We are working on the DS part, HTTPS connection is working! That is a really big step for lendeverse's ds app! Unfortunately, we don't think that LendeVerse DS is going to be released before 2027.  
 
 ## 🎯 Development goals
 I want LendeVerse to be accessible on older devices while keeping things :
 - A chat.
 - Social features.
 - And support.
-
-## ❔ How to access
-- [Web](https://sites.google.com/view/lendeverse/home)
-- [Wii Repository](https://github.com/Guyis573/LendeVerse-Wii) (Don't try to put the website on the internet channel.)
