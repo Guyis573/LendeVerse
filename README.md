@@ -29,10 +29,4 @@ LendeVerse is built using web technologies and Cloudflare services.
 ## 🚧 Development
 LendeVerse is still growing. There are many things to do!
 
-We are working on the DS part, HTTPS connection is working! That is a really big step for lendeverse's ds app! Unfortunately, we don't think that LendeVerse DS is going to be released before 2027.  
-
-## 🎯 Development goals
-I want LendeVerse to be accessible on older devices while keeping things :
-- A chat.
-- Social features.
-- And support.
+We are working on the DS part, HTTPS connection is working! That is a really big step for lendeverse's ds app! Unfortunately, we don't think that LendeVerse DS is going to be released before 2027.
